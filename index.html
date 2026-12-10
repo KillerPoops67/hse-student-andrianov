@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Я — студент ВШЭ | Ефим Андрианов</title>
+</head>
+<body>
+
+  <header>
+    <h1>Я — студент ВШЭ</h1>
+    <p>Персональная учебная страница студента МИЭМ НИУ ВШЭ</p>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#courses">Дисциплины</a></li>
+        <li><a href="feedback.html">Обратная связь</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+
+    <!-- Блок 1: Обо мне + векторная графика -->
+    <section id="about">
+      <h2>Обо мне</h2>
+
+      <figure>
+        <svg width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Аватар студента">
+          <circle cx="70" cy="70" r="68" fill="#e6f4f1" stroke="#0f766e" stroke-width="3"/>
+          <path d="M32 122 C38 96, 102 96, 108 122" fill="#0f766e"/>
+          <circle cx="70" cy="64" r="24" fill="#f3c69f"/>
+          <circle cx="62" cy="62" r="2.8" fill="#1e293b"/>
+          <circle cx="78" cy="62" r="2.8" fill="#1e293b"/>
+          <path d="M62 72 Q70 79 78 72" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
+          <polygon points="70,24 106,38 70,50 34,38" fill="#1e293b"/>
+          <rect x="54" y="42" width="32" height="9" rx="2" fill="#1e293b"/>
+          <line x1="100" y1="40" x2="100" y2="58" stroke="#f59e0b" stroke-width="3"/>
+          <circle cx="100" cy="59" r="3.5" fill="#f59e0b"/>
+        </svg>
+        <figcaption>Студент программы «Прикладная математика»</figcaption>
+      </figure>
+
+      <p>
+        Меня зовут <strong>Ефим Андрианов</strong>. Я учусь на бакалавриате в
+        <abbr title="Национальный исследовательский университет «Высшая школа экономики»">НИУ ВШЭ</abbr>
+        в институте <em>МИЭМ</em> (корпус в Строгино, Таллинская ул., д. 34).
+      </p>
+      <p>
+        В учебе и проектах больше всего интересуюсь <mark>анализом данных, Python и базами данных</mark>.
+        Чаще всего работаю с <code>PostgreSQL</code>, <code>numpy</code> и <code>pandas</code>,
+        а в свободное время катаюсь на сноуборде.
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Блок 2: Схема корпуса -->
+    <section id="campus">
+      <h2>Мой университет</h2>
+      <figure>
+        <svg width="360" height="190" viewBox="0 0 420 220" role="img" aria-label="Схема учебного корпуса МИЭМ">
+          <rect width="420" height="220" rx="14" fill="#e0f2fe"/>
+          <circle cx="365" cy="48" r="24" fill="#fbbf24"/>
+          <rect y="182" width="420" height="38" fill="#65a30d"/>
+          <rect x="65" y="58" width="290" height="124" rx="4" fill="#0f766e"/>
+          <text x="210" y="46" text-anchor="middle" font-weight="700" font-size="16" fill="#0f766e">МИЭМ ВШЭ</text>
+          <rect x="88" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="136" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="250" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="298" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="88" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="136" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="250" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="298" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
+          <rect x="193" y="134" width="34" height="48" rx="2" fill="#f8fafc"/>
+        </svg>
+        <figcaption>Учебный корпус МИЭМ на Таллинской улице (схематичный рисунок)</figcaption>
+      </figure>
+    </section>
+
+    <hr>
+
+    <!-- Блок 3: Таблица дисциплин -->
+    <article id="courses">
+      <h2>Мои дисциплины</h2>
+      <p>Список основных предметов, которые я прохожу во 2 и 3 модулях:</p>
+
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Дисциплины 2 и 3 модулей</caption>
+        <thead>
+          <tr>
+            <th>Модуль</th>
+            <th>Дисциплина</th>
+            <th>Форма контроля</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="3">3 модуль</td>
+            <td>Введение в суперкомпьютерное моделирование</td>
+            <td>Экзамен</td>
+          </tr>
+          <tr>
+            <td>Подготовка и защита Project Proposal по теме ВКР</td>
+            <td>Экзамен</td>
+          </tr>
+          <tr>
+            <td><strong>Веб-программирование</strong></td>
+            <td>Экзамен</td>
+          </tr>
+          <tr>
+            <td rowspan="3">2 модуль</td>
+            <td>Численные методы</td>
+            <td>Экзамен</td>
+          </tr>
+          <tr>
+            <td>Теория управления</td>
+            <td>Экзамен</td>
+          </tr>
+          <tr>
+            <td>Вариационные методы в задачах математического моделирования</td>
+            <td>Экзамен</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2"><strong>Всего дисциплин</strong></td>
+            <td><strong>6</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+    </article>
+
+    <hr>
+
+    <!-- Блок 4: Аудио и видео -->
+    <section id="media">
+      <h2>Аудио и видео</h2>
+
+      <h3>Мелодия</h3>
+      <audio controls>
+        <source src="media/track.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает воспроизведение аудио.
+      </audio>
+
+      <h3>Ролик о ВШЭ</h3>
+      <video width="360" controls>
+        <source src="media/hse-video.mp4" type="video/mp4">
+        Ваш браузер не поддерживает воспроизведение видео.
+      </video>
+    </section>
+
+    <hr>
+
+    <!-- Блок 5: Боковая/дополнительная информация -->
+    <aside>
+      <h2>Полезно знать</h2>
+
+      <blockquote>
+        <p>Страница сделана в рамках первого домашнего задания по курсу «Веб-программирование».</p>
+      </blockquote>
+
+      <details>
+        <summary>Как поступить в МИЭМ НИУ ВШЭ?</summary>
+        <p>
+          Поступить можно по результатам ЕГЭ (математика, информатика или физика, русский язык)
+          либо без вступительных испытаний (БВИ) по дипломам олимпиад.
+        </p>
+      </details>
+
+      <h3>Полезные ссылки</h3>
+      <ul>
+        <li><a href="https://www.hse.ru/" target="_blank" rel="noopener">Сайт НИУ ВШЭ</a></li>
+        <li><a href="https://miem.hse.ru/" target="_blank" rel="noopener">Сайт МИЭМ</a></li>
+        <li><a href="feedback.html">Перейти к форме обратной связи</a></li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Ефим Андрианов. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</p>
+    <address>
+      Связаться со мной: <a href="feedback.html">Форма обратной связи</a>
+    </address>
+  </footer>
+
+</body>
+</html>

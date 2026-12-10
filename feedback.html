@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обратная связь | Ефим Андрианов</title>
+</head>
+<body>
+
+  <header>
+    <h1>Обратная связь</h1>
+    <p>Связаться со студентом МИЭМ Ефимом Андриановым</p>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="feedback.html">Обратная связь</a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <section>
+      <h2>Напишите мне</h2>
+      <p>
+        Заполните форму ниже, если хотите задать вопрос по учебе, обсудить <strong>проект</strong>
+        или оставить отзыв о сайте.
+      </p>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Контактные данные</legend>
+
+          <p>
+            <label for="user-name">Ваше имя*:</label><br>
+            <input type="text" id="user-name" name="user_name" placeholder="Иван Иванов" required>
+          </p>
+
+          <p>
+            <label for="user-email">Email*:</label><br>
+            <input type="email" id="user-email" name="user_email" placeholder="student@edu.hse.ru" required>
+          </p>
+
+          <p>
+            <label for="user-phone">Телефон:</label><br>
+            <input type="tel" id="user-phone" name="user_phone" placeholder="+7 (999) 123-45-67">
+          </p>
+
+          <p>
+            <label for="user-course">Ваш курс:</label><br>
+            <input type="number" id="user-course" name="user_course" min="1" max="6" value="3">
+          </p>
+
+          <p>
+            <label for="reply-date">Удобная дата ответа:</label><br>
+            <input type="date" id="reply-date" name="reply_date">
+          </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Детали сообщения</legend>
+
+          <p>
+            <label for="topic">Тема обращения*:</label><br>
+            <select id="topic" name="topic" required>
+              <option value="" disabled selected>Выберите тему...</option>
+              <option value="study">Учеба и домашки</option>
+              <option value="project">Совместный проект / ВКР</option>
+              <option value="review">Отзыв о сайте</option>
+              <option value="other">Другое</option>
+            </select>
+          </p>
+
+          <p>
+            <span>Кто вы?</span><br>
+            <label><input type="radio" name="role" value="student" checked> Студент ВШЭ</label><br>
+            <label><input type="radio" name="role" value="teacher"> Преподаватель</label><br>
+            <label><input type="radio" name="role" value="guest"> Гость</label>
+          </p>
+
+          <p>
+            <span>Интересующие темы:</span><br>
+            <label><input type="checkbox" name="interests" value="python"> Python / ML</label><br>
+            <label><input type="checkbox" name="interests" value="sql"> Базы данных</label><br>
+            <label><input type="checkbox" name="interests" value="web"> Веб-разработка</label>
+          </p>
+
+          <p>
+            <label for="rating">Оценка сайта (от 1 до 10):</label><br>
+            <input type="range" id="rating" name="rating" min="1" max="10" value="8">
+          </p>
+
+          <p>
+            <label for="file">Прикрепить файл:</label><br>
+            <input type="file" id="file" name="attachment">
+          </p>
+
+          <p>
+            <label for="message">Текст сообщения*:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" placeholder="Напишите ваш вопрос..." required></textarea>
+          </p>
+
+          <p>
+            <label>
+              <input type="checkbox" name="agreement" required>
+              Согласен на обработку данных формы*
+            </label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Отправить</button>
+          <button type="reset">Очистить форму</button>
+        </p>
+
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Ефим Андрианов. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</p>
+    <p><a href="index.html">Вернуться на главную</a></p>
+  </footer>
+
+</body>
+</html>
