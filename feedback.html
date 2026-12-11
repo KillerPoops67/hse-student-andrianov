@@ -3,130 +3,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Обратная связь | Ефим Андрианов</title>
+  <title>Обратная связь — Ефим Андрианов (БПМ233)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .feedback-form fieldset {
+      background-color: #fafcfd;
+    }
+  </style>
 </head>
-<body>
+<body id="top">
 
-  <header>
-    <h1>Обратная связь</h1>
-    <p>Связаться со студентом МИЭМ Ефимом Андриановым</p>
-
-    <nav aria-label="Основная навигация">
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="feedback.html">Обратная связь</a></li>
-      </ul>
-    </nav>
-    <hr>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-title">Я — студент ВШЭ</span>
+      </div>
+      <nav class="nav-menu" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="index.html#campus">Кампус</a>
+        <a href="feedback.html" class="active">Обратная связь</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section>
-      <h2>Напишите мне</h2>
-      <p>
-        Заполните форму ниже, если хотите задать вопрос по учебе, обсудить <strong>проект</strong>
-        или оставить отзыв о сайте.
+  <main class="container page-content">
+    <section class="card form-card">
+      <h1 style="margin-top: 0;">Форма обратной связи</h1>
+      <p class="tagline">
+        Если хотите обсудить учебную задачу, совместный проект или оставить отзыв о сайте — заполните форму
+        или напишите напрямую в Telegram <a href="https://t.me/nogagirafa" target="_blank" rel="noopener">@nogagirafa</a>.
+        Поля со звёздочкой (<span class="req">*</span>) обязательны.
       </p>
 
-      <form action="#" method="post">
-
+      <form action="#" method="post" class="feedback-form">
         <fieldset>
           <legend>Контактные данные</legend>
 
-          <p>
-            <label for="user-name">Ваше имя*:</label><br>
-            <input type="text" id="user-name" name="user_name" placeholder="Иван Иванов" required>
-          </p>
+          <div class="form-row">
+            <div class="field">
+              <label for="user-name">Ваше имя <span class="req">*</span></label>
+              <input type="text" id="user-name" name="user_name" placeholder="Алексей Смирнов" required>
+            </div>
 
-          <p>
-            <label for="user-email">Email*:</label><br>
-            <input type="email" id="user-email" name="user_email" placeholder="student@edu.hse.ru" required>
-          </p>
+            <div class="field">
+              <label for="user-email">Электронная почта <span class="req">*</span></label>
+              <input type="email" id="user-email" name="user_email" placeholder="name@edu.hse.ru" required>
+            </div>
+          </div>
 
-          <p>
-            <label for="user-phone">Телефон:</label><br>
-            <input type="tel" id="user-phone" name="user_phone" placeholder="+7 (999) 123-45-67">
-          </p>
+          <div class="form-row">
+            <div class="field">
+              <label for="user-phone">Телефон (необязательно)</label>
+              <input type="tel" id="user-phone" name="user_phone" placeholder="+7 (999) 000-00-00">
+            </div>
 
-          <p>
-            <label for="user-course">Ваш курс:</label><br>
-            <input type="number" id="user-course" name="user_course" min="1" max="6" value="3">
-          </p>
-
-          <p>
-            <label for="reply-date">Удобная дата ответа:</label><br>
-            <input type="date" id="reply-date" name="reply_date">
-          </p>
+            <div class="field">
+              <label for="reply-date">Удобная дата ответа</label>
+              <input type="date" id="reply-date" name="reply_date">
+            </div>
+          </div>
         </fieldset>
-
-        <br>
 
         <fieldset>
-          <legend>Детали сообщения</legend>
+          <legend>Детали обращения</legend>
 
-          <p>
-            <label for="topic">Тема обращения*:</label><br>
+          <div class="field">
+            <label for="topic">Тема сообщения <span class="req">*</span></label>
             <select id="topic" name="topic" required>
               <option value="" disabled selected>Выберите тему...</option>
-              <option value="study">Учеба и домашки</option>
-              <option value="project">Совместный проект / ВКР</option>
+              <option value="study">Учёба в МИЭМ</option>
+              <option value="project">Совместный проект / код</option>
               <option value="review">Отзыв о сайте</option>
-              <option value="other">Другое</option>
+              <option value="other">Другой вопрос</option>
             </select>
-          </p>
+          </div>
 
-          <p>
-            <span>Кто вы?</span><br>
-            <label><input type="radio" name="role" value="student" checked> Студент ВШЭ</label><br>
-            <label><input type="radio" name="role" value="teacher"> Преподаватель</label><br>
-            <label><input type="radio" name="role" value="guest"> Гость</label>
-          </p>
+          <div class="field">
+            <span class="field-label">Ваш статус</span>
+            <div class="inline-checks">
+              <label><input type="radio" name="role" value="student" checked> Студент ВШЭ</label>
+              <label><input type="radio" name="role" value="teacher"> Преподаватель</label>
+              <label><input type="radio" name="role" value="guest"> Гость</label>
+            </div>
+          </div>
 
-          <p>
-            <span>Интересующие темы:</span><br>
-            <label><input type="checkbox" name="interests" value="python"> Python / ML</label><br>
-            <label><input type="checkbox" name="interests" value="sql"> Базы данных</label><br>
-            <label><input type="checkbox" name="interests" value="web"> Веб-разработка</label>
-          </p>
+          <div class="field">
+            <span class="field-label">Интересующие темы</span>
+            <div class="inline-checks">
+              <label><input type="checkbox" name="interests" value="python"> Python / ML</label>
+              <label><input type="checkbox" name="interests" value="cv"> Компьютерное зрение</label>
+              <label><input type="checkbox" name="interests" value="web"> Веб-разработка</label>
+            </div>
+          </div>
 
-          <p>
-            <label for="rating">Оценка сайта (от 1 до 10):</label><br>
-            <input type="range" id="rating" name="rating" min="1" max="10" value="8">
-          </p>
+          <div class="field">
+            <label for="urgency">Срочность вопроса (от 1 до 10)</label>
+            <input type="range" id="urgency" name="urgency" min="1" max="10" value="5">
+          </div>
 
-          <p>
-            <label for="file">Прикрепить файл:</label><br>
+          <div class="field">
+            <label for="file">Прикрепить файл</label>
             <input type="file" id="file" name="attachment">
-          </p>
+          </div>
 
-          <p>
-            <label for="message">Текст сообщения*:</label><br>
-            <textarea id="message" name="message" rows="5" cols="40" placeholder="Напишите ваш вопрос..." required></textarea>
-          </p>
+          <div class="field">
+            <label for="message">Текст сообщения <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Напишите ваш вопрос..." required></textarea>
+          </div>
 
-          <p>
-            <label>
-              <input type="checkbox" name="agreement" required>
-              Согласен на обработку данных формы*
+          <div class="field">
+            <label class="consent-line">
+              <input type="checkbox" name="consent" required>
+              Согласен на обработку введённых данных <span class="req">*</span>
             </label>
-          </p>
+          </div>
         </fieldset>
 
-        <p>
-          <button type="submit">Отправить</button>
-          <button type="reset">Очистить форму</button>
-        </p>
-
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Отправить сообщение</button>
+          <button type="reset" class="btn-secondary">Очистить форму</button>
+        </div>
       </form>
+    </section>
+
+    <section class="card">
+      <h2>Частые вопросы</h2>
+      <details class="info-spoiler">
+        <summary>Для чего создан этот сайт?</summary>
+        <p>Это учебный проект по курсу «Веб-программирование» (4 курс, БПМ233, МИЭМ НИУ ВШЭ).</p>
+      </details>
+      <details class="info-spoiler">
+        <summary>Отправляются ли данные формы на сервер?</summary>
+        <p>Нет, сайт полностью статический и размещён на GitHub Pages — форма демонстрационная. Для реальной связи пишите в Telegram @nogagirafa.</p>
+      </details>
     </section>
   </main>
 
-  <hr>
-
-  <footer>
-    <p>&copy; 2026 Ефим Андрианов. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</p>
-    <p><a href="index.html">Вернуться на главную</a></p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; 2026 Ефим Андрианов · 4 курс, БПМ233 · МИЭМ НИУ ВШЭ</p>
+      <address>
+        <a href="https://t.me/nogagirafa" target="_blank" rel="noopener">Telegram: @nogagirafa</a> ·
+        <a href="index.html">На главную</a>
+      </address>
+    </div>
   </footer>
+
+  <a href="#top" class="fab-top" aria-label="Наверх">↑</a>
 
 </body>
 </html>
