@@ -3,174 +3,235 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Я — студент ВШЭ | Ефим Андрианов</title>
+  <title>Ефим Андрианов — Студент ВШЭ (БПМ233)</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v10.3.1/ol.css">
+
+  <!-- Внутренний тег style (ДЗ 2) -->
+  <style>
+    .tagline {
+      letter-spacing: 0.3px;
+      color: #475569;
+    }
+    #map-hint {
+      font-size: 0.88rem;
+      color: #64748b;
+    }
+  </style>
 </head>
-<body>
+<body id="top">
 
-  <header>
-    <h1>Я — студент ВШЭ</h1>
-    <p>Персональная учебная страница студента МИЭМ НИУ ВШЭ</p>
-
-    <nav aria-label="Основная навигация">
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="#about">Обо мне</a></li>
-        <li><a href="#courses">Дисциплины</a></li>
-        <li><a href="feedback.html">Обратная связь</a></li>
-      </ul>
-    </nav>
-    <hr>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-title">Я — студент ВШЭ</span>
+      </div>
+      <nav class="nav-menu" aria-label="Основная навигация">
+        <a href="index.html" class="active">Главная</a>
+        <a href="#campus">Кампус</a>
+        <a href="feedback.html">Обратная связь</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main class="container page-content">
 
-    <!-- Блок 1: Обо мне + векторная графика -->
-    <section id="about">
-      <h2>Обо мне</h2>
+    <!-- Блок 1: Обо мне + карточка фактов -->
+    <section class="hero-grid">
+      <article class="card">
+        <span class="pill-badge">МИЭМ · 4 курс · БПМ233</span>
+        <h1 style="margin-top: 0.5rem;">Ефим Андрианов</h1>
+        <p class="tagline">ОП «Прикладная математика», <abbr title="Национальный исследовательский университет «Высшая школа экономики»">НИУ ВШЭ</abbr></p>
 
-      <figure>
-        <svg width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Аватар студента">
-          <circle cx="70" cy="70" r="68" fill="#e6f4f1" stroke="#0f766e" stroke-width="3"/>
-          <path d="M32 122 C38 96, 102 96, 108 122" fill="#0f766e"/>
-          <circle cx="70" cy="64" r="24" fill="#f3c69f"/>
-          <circle cx="62" cy="62" r="2.8" fill="#1e293b"/>
-          <circle cx="78" cy="62" r="2.8" fill="#1e293b"/>
-          <path d="M62 72 Q70 79 78 72" fill="none" stroke="#1e293b" stroke-width="2.5" stroke-linecap="round"/>
-          <polygon points="70,24 106,38 70,50 34,38" fill="#1e293b"/>
-          <rect x="54" y="42" width="32" height="9" rx="2" fill="#1e293b"/>
-          <line x1="100" y1="40" x2="100" y2="58" stroke="#f59e0b" stroke-width="3"/>
-          <circle cx="100" cy="59" r="3.5" fill="#f59e0b"/>
-        </svg>
-        <figcaption>Студент программы «Прикладная математика»</figcaption>
-      </figure>
-
-      <p>
-        Меня зовут <strong>Ефим Андрианов</strong>. Я учусь на бакалавриате в
-        <abbr title="Национальный исследовательский университет «Высшая школа экономики»">НИУ ВШЭ</abbr>
-        в институте <em>МИЭМ</em> (корпус в Строгино, Таллинская ул., д. 34).
-      </p>
-      <p>
-        В учебе и проектах больше всего интересуюсь <mark>анализом данных, Python и базами данных</mark>.
-        Чаще всего работаю с <code>PostgreSQL</code>, <code>numpy</code> и <code>pandas</code>,
-        а в свободное время катаюсь на сноуборде.
-      </p>
-    </section>
-
-    <hr>
-
-    <!-- Блок 2: Схема корпуса -->
-    <section id="campus">
-      <h2>Мой университет</h2>
-      <figure>
-        <svg width="360" height="190" viewBox="0 0 420 220" role="img" aria-label="Схема учебного корпуса МИЭМ">
-          <rect width="420" height="220" rx="14" fill="#e0f2fe"/>
-          <circle cx="365" cy="48" r="24" fill="#fbbf24"/>
-          <rect y="182" width="420" height="38" fill="#65a30d"/>
-          <rect x="65" y="58" width="290" height="124" rx="4" fill="#0f766e"/>
-          <text x="210" y="46" text-anchor="middle" font-weight="700" font-size="16" fill="#0f766e">МИЭМ ВШЭ</text>
-          <rect x="88" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="136" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="250" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="298" y="76" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="88" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="136" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="250" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="298" y="114" width="34" height="24" rx="2" fill="#e0f2fe"/>
-          <rect x="193" y="134" width="34" height="48" rx="2" fill="#f8fafc"/>
-        </svg>
-        <figcaption>Учебный корпус МИЭМ на Таллинской улице (схематичный рисунок)</figcaption>
-      </figure>
-    </section>
-
-    <hr>
-
-    <!-- Блок 3: Таблица дисциплин -->
-    <article id="courses">
-      <h2>Мои дисциплины</h2>
-      <p>Список основных предметов, которые я прохожу во 2 и 3 модулях:</p>
-
-      <table border="1" cellpadding="8" cellspacing="0">
-        <caption>Дисциплины 2 и 3 модулей</caption>
-        <thead>
-          <tr>
-            <th>Модуль</th>
-            <th>Дисциплина</th>
-            <th>Форма контроля</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td rowspan="3">3 модуль</td>
-            <td>Введение в суперкомпьютерное моделирование</td>
-            <td>Экзамен</td>
-          </tr>
-          <tr>
-            <td>Подготовка и защита Project Proposal по теме ВКР</td>
-            <td>Экзамен</td>
-          </tr>
-          <tr>
-            <td><strong>Веб-программирование</strong></td>
-            <td>Экзамен</td>
-          </tr>
-          <tr>
-            <td rowspan="3">2 модуль</td>
-            <td>Численные методы</td>
-            <td>Экзамен</td>
-          </tr>
-          <tr>
-            <td>Теория управления</td>
-            <td>Экзамен</td>
-          </tr>
-          <tr>
-            <td>Вариационные методы в задачах математического моделирования</td>
-            <td>Экзамен</td>
-          </tr>
-        </tbody>
-        <tfoot>
-          <tr>
-            <td colspan="2"><strong>Всего дисциплин</strong></td>
-            <td><strong>6</strong></td>
-          </tr>
-        </tfoot>
-      </table>
-    </article>
-
-    <hr>
-
-    <!-- Блок 4: Боковая/дополнительная информация -->
-    <aside>
-      <h2>Полезно знать</h2>
-
-      <blockquote>
-        <p>Страница сделана в рамках первого домашнего задания по курсу «Веб-программирование».</p>
-      </blockquote>
-
-      <details>
-        <summary>Как поступить в МИЭМ НИУ ВШЭ?</summary>
-        <p>
-          Поступить можно по результатам ЕГЭ (математика, информатика или физика, русский язык)
-          либо без вступительных испытаний (БВИ) по дипломам олимпиад.
+        <p class="lead-text">
+          Привет! Я учусь на 4 курсе бакалавриата в группе <strong>БПМ233</strong> в
+          <em>Московском институте электроники и математики (МИЭМ)</em>. Учёба в Вышке — это
+          <mark>четыре модуля в год</mark>, плотный график и постоянная практика.
         </p>
-      </details>
+        <p>
+          Больше всего мне нравится применять математику и код в прикладных задачах: от компьютерного
+          зрения и анализа данных на <code>Python</code> до проектирования баз данных в <code>PostgreSQL</code>.
+          Одним из моих учебных проектов стал <strong>«Распознаватель вызова для людей с ослабленным слухом»</strong> —
+          прикладное решение, помогающее вовремя реагировать на важные звуковые сигналы.
+        </p>
 
-      <h3>Полезные ссылки</h3>
-      <ul>
-        <li><a href="https://www.hse.ru/" target="_blank" rel="noopener">Сайт НИУ ВШЭ</a></li>
-        <li><a href="https://miem.hse.ru/" target="_blank" rel="noopener">Сайт МИЭМ</a></li>
-        <li><a href="feedback.html">Перейти к форме обратной связи</a></li>
+        <blockquote>
+          <p>«Лучший способ разобраться в сложной задаче — разбить её на части и написать рабочий прототип».</p>
+          <cite>— Рабочий принцип на каждый модуль</cite>
+        </blockquote>
+      </article>
+
+      <aside class="card photo-card">
+        <figure class="campus-photo">
+          <!-- Положи фото корпуса МИЭМ рядом как miem.jpg -->
+          <img
+            src="miem.jpg"
+            onerror="this.src='https://placehold.co/600x400/18222f/10b981?text=MIEM+HSE+%7C+BPM233'"
+            alt="Корпус МИЭМ НИУ ВШЭ в Строгино"
+          >
+          <figcaption>Корпус МИЭМ в Строгино, ул. Таллинская, 34</figcaption>
+        </figure>
+
+        <dl class="quick-facts">
+          <dt>Вуз</dt>
+          <dd>НИУ ВШЭ (МИЭМ)</dd>
+          <dt>Программа</dt>
+          <dd>Прикладная математика</dd>
+          <dt>Курс / группа</dt>
+          <dd>4 курс, БПМ233</dd>
+          <dt>Telegram</dt>
+          <dd><a href="https://t.me/nogagirafa" target="_blank" rel="noopener">@nogagirafa</a></dd>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- Блок 2: Интересы (flexbox-теги) -->
+    <section class="card">
+      <h2>Учебные и технические интересы</h2>
+      <p>Направления, которым я уделяю больше всего времени на выпускном курсе:</p>
+      <ul class="tag-list">
+        <li>Python и анализ данных</li>
+        <li>Компьютерное зрение</li>
+        <li>Прикладные стохастические модели</li>
+        <li>Базы данных (PostgreSQL)</li>
+        <li>Численные методы</li>
+        <li>Веб-программирование</li>
       </ul>
-    </aside>
+    </section>
+
+    <!-- Блок 3: Таблица дисциплин + цели -->
+    <section class="two-col-grid">
+      <article class="card">
+        <h2>Дисциплины 2026/2027 уч. года</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Учебный план 4 курса (группа БПМ233)</caption>
+            <thead>
+              <tr>
+                <th>Модуль</th>
+                <th>Дисциплина</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="4"><strong>2 модуль</strong></td>
+                <td>Численные методы</td>
+              </tr>
+              <tr>
+                <td>Современные информационные технологии в бизнесе</td>
+              </tr>
+              <tr>
+                <td>Теория управления</td>
+              </tr>
+              <tr>
+                <td>Вариационные методы в задачах современного математического моделирования</td>
+              </tr>
+              <tr>
+                <td rowspan="7"><strong>3 модуль</strong></td>
+                <td><strong>Веб-программирование</strong></td>
+              </tr>
+              <tr>
+                <td>Компьютерное зрение</td>
+              </tr>
+              <tr>
+                <td>Прикладные стохастические модели</td>
+              </tr>
+              <tr>
+                <td>Введение в суперкомпьютерное моделирование</td>
+              </tr>
+              <tr>
+                <td>Подготовка и защита Project Proposal по теме ВКР</td>
+              </tr>
+              <tr>
+                <td>Научно-исследовательский семинар</td>
+              </tr>
+              <tr>
+                <td>Преддипломная практика</td>
+              </tr>
+              <tr>
+                <td rowspan="2"><strong>4 модуль</strong></td>
+                <td>Подготовка выпускной квалификационной работы</td>
+              </tr>
+              <tr>
+                <td>Защита выпускной квалификационной работы</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td><strong>Итого (2–4 модули)</strong></td>
+                <td><strong>13 дисциплин и этапов ВКР</strong></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </article>
+
+      <aside class="card">
+        <h2>Планы на 4 курс</h2>
+        <ol class="goals-list">
+          <li>Закрыть все домашние задания по веб-программированию и разместить проект на GitHub Pages.</li>
+          <li>Защитить Project Proposal, пройти преддипломную практику и написать ВКР.</li>
+          <li>Углубить практику в компьютерном зрении, Python и проектировании баз данных.</li>
+          <li>Успешно защитить диплом летом 2027 года и выбраться в горы на сноуборд.</li>
+        </ol>
+
+        <details class="info-spoiler">
+          <summary>Полезные ссылки</summary>
+          <ul class="links-list">
+            <li><a href="https://t.me/nogagirafa" target="_blank" rel="noopener">Мой Telegram (@nogagirafa)</a></li>
+            <li><a href="https://www.hse.ru/" target="_blank" rel="noopener">Официальный сайт НИУ ВШЭ</a></li>
+            <li><a href="https://miem.hse.ru/" target="_blank" rel="noopener">Портал МИЭМ</a></li>
+            <li><a href="https://smartedu.hse.ru/" target="_blank" rel="noopener">SmartLMS</a></li>
+          </ul>
+        </details>
+      </aside>
+    </section>
+
+    <!-- Блок 4: Интерактивная карта OpenLayers (ДЗ 3) -->
+    <section id="campus" class="card">
+      <h2>Где я учусь (OpenLayers)</h2>
+      <p>Учебный корпус МИЭМ НИУ ВШЭ: <em style="color: #059669;">Москва, Таллинская улица, д. 34</em>.</p>
+      <div id="map" class="ol-map" aria-label="Интерактивная карта кампуса МИЭМ"></div>
+      <p id="map-hint">Используйте колёсико мыши или кнопки «+» / «−» для масштабирования. Метка отмечает главный корпус МИЭМ.</p>
+    </section>
 
   </main>
 
-  <hr>
-
-  <footer>
-    <p>&copy; 2026 Ефим Андрианов. Учебная страница для курса «Веб-программирование», НИУ ВШЭ.</p>
-    <address>
-      Связаться со мной: <a href="feedback.html">Форма обратной связи</a>
-    </address>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; 2026 Ефим Андрианов · 4 курс, БПМ233 · МИЭМ НИУ ВШЭ</p>
+      <address>
+        <a href="https://t.me/nogagirafa" target="_blank" rel="noopener">Telegram: @nogagirafa</a> ·
+        <a href="feedback.html">Обратная связь</a>
+      </address>
+    </div>
   </footer>
 
+  <!-- Виртуальный чат с автором (ДЗ 3) -->
+  <div id="chat-box" class="chat-box hidden" aria-live="polite">
+    <div class="chat-head">
+      <span>Чат с Ефимом</span>
+      <button type="button" id="chat-close" aria-label="Закрыть чат">&times;</button>
+    </div>
+    <div id="chat-log" class="chat-log">
+      <div class="chat-msg bot">
+        Привет! Напиши про <strong>ВШЭ</strong>, <strong>проект</strong>, <strong>Python</strong>, <strong>ТГ</strong> или <strong>сноуборд</strong> — либо запиши голосовое.
+      </div>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input type="text" id="chat-input" placeholder="Напишите сообщение..." autocomplete="off">
+      <button type="button" id="voice-btn" class="chat-icon-btn" title="Записать голосовое">🎤</button>
+      <button type="submit" class="chat-send-btn">➤</button>
+    </form>
+  </div>
+
+  <!-- Плавающие кнопки -->
+  <button type="button" id="chat-toggle" class="fab-chat">💬 Чат с автором</button>
+  <a href="#top" class="fab-top" aria-label="Наверх">↑</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/ol@v10.3.1/dist/ol.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
